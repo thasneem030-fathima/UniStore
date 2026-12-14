@@ -1,4 +1,4 @@
-// EduKit Customizer Preview - 100% working
+//  Customizer Preview - 100% working
 document.addEventListener('DOMContentLoaded', () => {
   const textInput = document.getElementById('text');
   const logoInput = document.getElementById('logo');

@@ -5,7 +5,7 @@ from werkzeug.security import generate_password_hash, check_password_hash
 from werkzeug.utils import secure_filename
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-DB = os.path.join(BASE, 'edukit.db')
+DB = os.path.join(BASE, '.db')
 app = Flask(__name__)
 app.secret_key = 'change-this-secret-key'
 app.config['UPLOAD_FOLDER'] = os.path.join(BASE, 'static', 'uploads')
@@ -303,7 +303,7 @@ def init_db():
     con.executescript(SCHEMA)
     if not con.execute('SELECT 1 FROM users').fetchone():
         con.execute('INSERT INTO users(name,email,password,is_admin) VALUES(?,?,?,1)',
-                    ('Admin', 'admin@edukit.com', generate_password_hash('admin123')))
+                    ('Admin', 'admin@.com', generate_password_hash('admin123')))
     if not con.execute('SELECT 1 FROM products').fetchone():
         con.executemany('INSERT INTO products(name,category,description,price,stock,customizable) '
                         'VALUES(?,?,?,?,?,?)', SEED)
