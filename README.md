@@ -1,14 +1,20 @@
-# UniStore - College Stationery Store
+# UniStore - E-Commerce Platform
 
-UniStore is a web application for college students to buy stationery items like Notebooks, Pens, Bags and more easily online.
+UniStore is an E-Commerce Platform especially for Uniforms, Corporate Apparels and Customized Gifting for Schools, Colleges and Corporate Companies.
 
 ## Features
 - User Registration and Login
-- Browse Products by Category
-- Search Products
+- Browse Uniforms, Corporate Apparels and Customized Gifts
+- Search and Filter Products by Category
 - Cart with Bulk Discount (10+ = 5%, 50+ = 10%, 100+ = 15%)
+- Customized Gifting - Personalized Products
 - Checkout and Order Management
-- Admin Dashboard to Manage Products and Orders
+- Admin Dashboard to Manage Products, Categories and Orders
+
+## Who Can Use?
+- Schools - School Uniforms, Bags, Customized Gifts
+- Colleges - College Uniforms, T-Shirts, Hoodies
+- Corporate Companies - Corporate Apparels, Employee Uniforms, Corporate Gifting
 
 ## Tech Stack
 - Python Flask
